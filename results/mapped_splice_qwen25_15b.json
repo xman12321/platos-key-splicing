@@ -1,0 +1,224 @@
+{
+  "config": {
+    "model": "models/Qwen2.5-1.5B",
+    "data": "data/qwen25_15b_lre_correct.json",
+    "out": "results/mapped_splice_qwen25_15b.json",
+    "layer_a": 10,
+    "layer_b": 12,
+    "max_pairs": 300,
+    "seed": 42
+  },
+  "scales": {
+    "last": 0.9998697638511658,
+    "first": 1.000105857849121,
+    "mid": 0.9999148845672607,
+    "final": 0.983171284198761,
+    "all_ent": 0.9998705387115479
+  },
+  "mapped_splice": {
+    "splice_fml_entity": {
+      "ok": 234,
+      "total": 300,
+      "acc": 0.78,
+      "by_len_match": {
+        "diff_len": {
+          "ok": 186,
+          "total": 239,
+          "acc": 0.7782426778242678
+        },
+        "same_len": {
+          "ok": 48,
+          "total": 61,
+          "acc": 0.7868852459016393
+        }
+      },
+      "by_b_len": {
+        "1": {
+          "ok": 6,
+          "total": 6,
+          "acc": 1.0
+        },
+        "2": {
+          "ok": 38,
+          "total": 52,
+          "acc": 0.7307692307692307
+        },
+        "3+": {
+          "ok": 190,
+          "total": 242,
+          "acc": 0.7851239669421488
+        }
+      }
+    },
+    "splice_fml_entity_plus_final": {
+      "ok": 257,
+      "total": 300,
+      "acc": 0.8566666666666667,
+      "by_len_match": {
+        "diff_len": {
+          "ok": 204,
+          "total": 239,
+          "acc": 0.8535564853556485
+        },
+        "same_len": {
+          "ok": 53,
+          "total": 61,
+          "acc": 0.8688524590163934
+        }
+      },
+      "by_b_len": {
+        "1": {
+          "ok": 6,
+          "total": 6,
+          "acc": 1.0
+        },
+        "2": {
+          "ok": 44,
+          "total": 52,
+          "acc": 0.8461538461538461
+        },
+        "3+": {
+          "ok": 207,
+          "total": 242,
+          "acc": 0.8553719008264463
+        }
+      }
+    },
+    "splice_ml_entity": {
+      "ok": 235,
+      "total": 300,
+      "acc": 0.7833333333333333,
+      "by_len_match": {
+        "diff_len": {
+          "ok": 185,
+          "total": 239,
+          "acc": 0.7740585774058577
+        },
+        "same_len": {
+          "ok": 50,
+          "total": 61,
+          "acc": 0.819672131147541
+        }
+      },
+      "by_b_len": {
+        "1": {
+          "ok": 6,
+          "total": 6,
+          "acc": 1.0
+        },
+        "2": {
+          "ok": 40,
+          "total": 52,
+          "acc": 0.7692307692307693
+        },
+        "3+": {
+          "ok": 189,
+          "total": 242,
+          "acc": 0.78099173553719
+        }
+      }
+    },
+    "splice_ml_entity_plus_final": {
+      "ok": 255,
+      "total": 300,
+      "acc": 0.85,
+      "by_len_match": {
+        "diff_len": {
+          "ok": 202,
+          "total": 239,
+          "acc": 0.8451882845188284
+        },
+        "same_len": {
+          "ok": 53,
+          "total": 61,
+          "acc": 0.8688524590163934
+        }
+      },
+      "by_b_len": {
+        "1": {
+          "ok": 6,
+          "total": 6,
+          "acc": 1.0
+        },
+        "2": {
+          "ok": 43,
+          "total": 52,
+          "acc": 0.8269230769230769
+        },
+        "3+": {
+          "ok": 206,
+          "total": 242,
+          "acc": 0.8512396694214877
+        }
+      }
+    },
+    "splice_single_ent_map": {
+      "ok": 230,
+      "total": 300,
+      "acc": 0.7666666666666667,
+      "by_len_match": {
+        "diff_len": {
+          "ok": 181,
+          "total": 239,
+          "acc": 0.7573221757322176
+        },
+        "same_len": {
+          "ok": 49,
+          "total": 61,
+          "acc": 0.8032786885245902
+        }
+      },
+      "by_b_len": {
+        "1": {
+          "ok": 6,
+          "total": 6,
+          "acc": 1.0
+        },
+        "2": {
+          "ok": 39,
+          "total": 52,
+          "acc": 0.75
+        },
+        "3+": {
+          "ok": 185,
+          "total": 242,
+          "acc": 0.7644628099173554
+        }
+      }
+    },
+    "splice_single_ent_map_plus_final": {
+      "ok": 252,
+      "total": 300,
+      "acc": 0.84,
+      "by_len_match": {
+        "diff_len": {
+          "ok": 201,
+          "total": 239,
+          "acc": 0.8410041841004184
+        },
+        "same_len": {
+          "ok": 51,
+          "total": 61,
+          "acc": 0.8360655737704918
+        }
+      },
+      "by_b_len": {
+        "1": {
+          "ok": 6,
+          "total": 6,
+          "acc": 1.0
+        },
+        "2": {
+          "ok": 44,
+          "total": 52,
+          "acc": 0.8461538461538461
+        },
+        "3+": {
+          "ok": 202,
+          "total": 242,
+          "acc": 0.8347107438016529
+        }
+      }
+    }
+  }
+}

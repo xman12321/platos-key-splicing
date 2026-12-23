@@ -1,0 +1,63 @@
+{
+  "config": {
+    "model": "models/Qwen2.5-1.5B",
+    "data": "data/qwen25_15b_lre_correct.json",
+    "out": "results/splice_patching_qwen25_15b.json",
+    "layer_b": 12,
+    "max_pairs": 300,
+    "seed": 42
+  },
+  "raw_splice": {
+    "splice_entity_only": {
+      "ok": 232,
+      "total": 300,
+      "acc": 0.7733333333333333,
+      "by_len_match": {
+        "diff_len": {
+          "ok": 184,
+          "total": 239,
+          "acc": 0.7698744769874477
+        },
+        "same_len": {
+          "ok": 48,
+          "total": 61,
+          "acc": 0.7868852459016393
+        }
+      }
+    },
+    "splice_entity_plus_final": {
+      "ok": 256,
+      "total": 300,
+      "acc": 0.8533333333333334,
+      "by_len_match": {
+        "diff_len": {
+          "ok": 202,
+          "total": 239,
+          "acc": 0.8451882845188284
+        },
+        "same_len": {
+          "ok": 54,
+          "total": 61,
+          "acc": 0.8852459016393442
+        }
+      }
+    },
+    "splice_all_from_entity_start": {
+      "ok": 295,
+      "total": 300,
+      "acc": 0.9833333333333333,
+      "by_len_match": {
+        "diff_len": {
+          "ok": 236,
+          "total": 239,
+          "acc": 0.9874476987447699
+        },
+        "same_len": {
+          "ok": 59,
+          "total": 61,
+          "acc": 0.9672131147540983
+        }
+      }
+    }
+  }
+}

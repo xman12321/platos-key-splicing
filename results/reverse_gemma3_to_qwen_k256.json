@@ -1,0 +1,124 @@
+{
+  "n_pairs": 299,
+  "modes": {
+    "last_only": {
+      "ok": 115,
+      "total": 299,
+      "acc": 0.38461538461538464,
+      "by_len_match": {
+        "diff_len": {
+          "ok": 77,
+          "total": 218,
+          "acc": 0.3532110091743119
+        },
+        "same_len": {
+          "ok": 38,
+          "total": 81,
+          "acc": 0.4691358024691358
+        }
+      }
+    },
+    "mid_last": {
+      "ok": 155,
+      "total": 299,
+      "acc": 0.5183946488294314,
+      "by_len_match": {
+        "diff_len": {
+          "ok": 108,
+          "total": 218,
+          "acc": 0.4954128440366973
+        },
+        "same_len": {
+          "ok": 47,
+          "total": 81,
+          "acc": 0.5802469135802469
+        }
+      }
+    },
+    "last_plus_mu_mid": {
+      "ok": 139,
+      "total": 299,
+      "acc": 0.46488294314381273,
+      "by_len_match": {
+        "diff_len": {
+          "ok": 98,
+          "total": 218,
+          "acc": 0.44954128440366975
+        },
+        "same_len": {
+          "ok": 41,
+          "total": 81,
+          "acc": 0.5061728395061729
+        }
+      }
+    },
+    "last_plus_wrong_mid": {
+      "ok": 132,
+      "total": 299,
+      "acc": 0.4414715719063545,
+      "by_len_match": {
+        "diff_len": {
+          "ok": 89,
+          "total": 218,
+          "acc": 0.40825688073394495
+        },
+        "same_len": {
+          "ok": 43,
+          "total": 81,
+          "acc": 0.5308641975308642
+        }
+      }
+    },
+    "splice_last_map_only": {
+      "ok": 117,
+      "total": 299,
+      "acc": 0.391304347826087,
+      "by_len_match": {
+        "diff_len": {
+          "ok": 82,
+          "total": 218,
+          "acc": 0.3761467889908257
+        },
+        "same_len": {
+          "ok": 35,
+          "total": 81,
+          "acc": 0.43209876543209874
+        }
+      }
+    },
+    "splice_ml_entity": {
+      "ok": 98,
+      "total": 299,
+      "acc": 0.3277591973244147,
+      "by_len_match": {
+        "diff_len": {
+          "ok": 72,
+          "total": 218,
+          "acc": 0.3302752293577982
+        },
+        "same_len": {
+          "ok": 26,
+          "total": 81,
+          "acc": 0.32098765432098764
+        }
+      }
+    },
+    "final_only": {
+      "ok": 0,
+      "total": 299,
+      "acc": 0.0,
+      "by_len_match": {
+        "diff_len": {
+          "ok": 0,
+          "total": 218,
+          "acc": 0.0
+        },
+        "same_len": {
+          "ok": 0,
+          "total": 81,
+          "acc": 0.0
+        }
+      }
+    }
+  }
+}

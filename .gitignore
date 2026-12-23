@@ -1,0 +1,14 @@
+# Model weights & datasets
+models/
+data/
+
+# Python
+__pycache__/
+*.py[cod]
+*.log
+.venv/
+venv/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
